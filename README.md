@@ -6,7 +6,7 @@ Enigma_01 のファームウェアとキーマップです。総合案内とビ�
 
 | 版 | ブランチ | キーマップを画面で変える | 中身 |
 |:-|:-|:-|:-|
-| **DYA 版**（初期） | `dya` | [DYA Studio](docs/DYA_Studio.md) でキーの割り当て・レイヤー・**同時押し・マクロ**まで。[ZMK Studio](docs/ZMK_Studio.md) も使える | cormoran さんの ZMK と、同時押し・マクロを画面で編集するモジュール |
+| **DYA 版**（おすすめ） | `dya` | [DYA Studio](docs/DYA_Studio.md) でキーの割り当て・レイヤー・**同時押し・マクロ**まで。[ZMK Studio](docs/ZMK_Studio.md) も使える | cormoran さんの ZMK と、同時押し・マクロを画面で編集するモジュール |
 | **公式版** | `zmk-main` | [ZMK Studio](docs/ZMK_Studio.md)・[DYA Studio](docs/DYA_Studio.md) でキーの割り当てとレイヤー | 公式の ZMK |
 
 キーの並び（初期キーマップ）は、2つの版で同じです。ファームは [Releases](https://github.com/nazuna293/zmk-Enigma_01-user-config/releases) からダウンロードできます（1.0u 配列のもの。1.5u・2.0u 配列は、書き込んだあと Studio で物理配置を切り替えます）。
@@ -19,7 +19,7 @@ Enigma_01 のファームウェアとキーマップです。総合案内とビ�
 - 書き込むと、キーマップはこのページの[初期キーマップ](#初期キーマップ)になります。以前に Studio でキーマップを変えていた方は、書き込んだあとキーの割り当てを確かめてください
 - 1.5u・2.0u 配列の方は、書き込んだあと Studio で物理配置を切り替えます（[配列を切り替える](https://github.com/nazuna293/Enigma_01/blob/main/docs/firmware.md#配列を切り替える)）
 - Studio で「ロックされている」と出たら、B を押したまま D の位置を押して解除します
-- 完成品の使い方（ユーザーガイド）は、[完成品の版のページ](https://github.com/nazuna293/Enigma_01/tree/40b5d13cd6acabd841759af384a4d29d9bb1a114)にあります。以前のファームのままでよい方は、`v1.0` ブランチをお使いください
+- 完成品の使い方は、[完成品の版のページ](https://github.com/nazuna293/Enigma_01/tree/be4fd81a1f595209a301dc2f24acc37bad779dec)にあります。以前のファームのままでよい方は、`v1.0` ブランチをお使いください
 
 ## 初期キーマップ
 
