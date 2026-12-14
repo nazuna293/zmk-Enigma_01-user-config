@@ -11,6 +11,16 @@ Enigma_01 のファームウェアとキーマップです。総合案内とビ�
 
 キーの並び（初期キーマップ）は、2つの版で同じです。ファームは [Releases](https://github.com/nazuna293/zmk-Enigma_01-user-config/releases) からダウンロードできます（1.0u 配列のもの。1.5u・2.0u 配列は、書き込んだあと Studio で物理配置を切り替えます）。
 
+## 完成品をお持ちの方へ
+
+組み立て済みでお届けした完成品にも、Releases の新しいファーム（DYA 版をおすすめします）を書き込めます。キーボードの定義は、完成品のときと同じです。
+
+- 書き込み方は、ビルドガイドの[ファームウェアの書き込み](https://github.com/nazuna293/Enigma_01/blob/main/docs/firmware.md#書き込む)と同じです（アッパーケースのリセットボタンをすばやく2回押す）
+- 書き込むと、キーマップはこのページの[初期キーマップ](#初期キーマップ)になります。以前に Studio でキーマップを変えていた方は、書き込んだあとキーの割り当てを確かめてください
+- 1.5u・2.0u 配列の方は、書き込んだあと Studio で物理配置を切り替えます（[配列を切り替える](https://github.com/nazuna293/Enigma_01/blob/main/docs/firmware.md#配列を切り替える)）
+- Studio で「ロックされている」と出たら、B を押したまま D の位置を押して解除します
+- 完成品の使い方（ユーザーガイド）は、[完成品の版のページ](https://github.com/nazuna293/Enigma_01/tree/40b5d13cd6acabd841759af384a4d29d9bb1a114)にあります。以前のファームのままでよい方は、`v1.0` ブランチをお使いください
+
 ## 初期キーマップ
 
 ![初期キーマップ（1.0u 配列）](https://raw.githubusercontent.com/nazuna293/zmk-Enigma_01-user-config/zmk-main/keymap-drawer/Enigma_01_a.svg)
