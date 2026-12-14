@@ -25,7 +25,7 @@ manifest:
       import: true
     - name: zmk-keyboard-Enigma_01
       remote: nazuna293
-      revision: zmk-main
+      revision: test-h1
     - name: zmk-layout-shift
       remote: kot149
       revision: v2
