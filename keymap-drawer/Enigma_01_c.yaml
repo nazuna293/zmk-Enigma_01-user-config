@@ -1,8 +1,8 @@
 layout: {zmk_keyboard: Enigma_01_c}
 layers:
   Base:
-  - {t: '&f2_f4', h: Alt}
-  - {t: '&f7_f8', h: Win}
+  - {t: F2/F4, h: Alt}
+  - {t: F7/F8, h: Win}
   - {t: TAB, h: LCTRL}
   - W
   - E
@@ -22,7 +22,7 @@ layers:
   - J
   - K
   - L
-  - '&colon_semi'
+  - ': / ;'
   - Z
   - X
   - C
@@ -30,10 +30,10 @@ layers:
   - {t: B, h: Set}
   - N
   - M
-  - '&comma_dot'
+  - ', / .'
   - UP
   - {t: /, h: RSHFT}
-  - {t: '&caps_word', h: LSHFT}
+  - {t: Caps Word, h: LSHFT}
   - LGUI
   - LALT
   - {t: SPACE, h: Num}
@@ -96,7 +96,7 @@ layers:
   - ''''
   - (
   - )
-  - INT YEN
+  - ¥
   - F1
   - F2
   - F3
@@ -181,9 +181,9 @@ layers:
   - PSCRN
   - SLCK
   - PAUSE BREAK
-  - '&jis_on'
-  - '&jis_off'
-  - '&studio_unlock'
+  - JIS
+  - US
+  - Studio 解除
   - ''
   - ''
   - ''
@@ -201,8 +201,8 @@ layers:
   - DEL
   - END
   - PG DN
-  - '&bootloader'
-  - '&sys_reset'
+  - 書き込み
+  - 再起動
   - ''
   - ''
   - ''
