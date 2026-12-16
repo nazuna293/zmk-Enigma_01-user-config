@@ -1,0 +1,17 @@
+# keymap-drawer の表示名（図の見た目だけ。ファームには関係しない）
+# ZMK のビヘイビア名（&f2_f4 など）のままだと分かりにくいので、図に出す名前を決める
+parse_config:
+  raw_binding_map:
+    "&f2_f4": "F2/F4"
+    "&f7_f8": "F7/F8"
+    "&caps_word": "Caps Word"
+    "&colon_semi": ": / ;"
+    "&comma_dot": ", / ."
+    "&kp INT_YEN": "¥"
+    "&kp INT_MUHENKAN": "無変換"
+    "&kp INT_HENKAN": "変換"
+    "&jis_on": "JIS"
+    "&jis_off": "US"
+    "&studio_unlock": "Studio 解除"
+    "&bootloader": "書き込み"
+    "&sys_reset": "再起動"
